@@ -30,12 +30,11 @@ There is no database, frontend, repository abstraction, or external runtime depe
 Install the .NET 10 SDK. Clone the repository using its assigned remote URL, then enter the repository directory:
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/kamalakaram/CourseRegistration
 cd CourseRegistration
 dotnet restore CourseRegistration.slnx
 ```
 
-The assessment materials did not include a repository URL; replace `<repository-url>` with the URL provided by the project owner.
 
 ## Build, Run, and Test
 
